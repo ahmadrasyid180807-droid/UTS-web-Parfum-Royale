@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARFUM Royale</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo-box">
+                <img src="images/logo.jpeg" alt="Logo">
+            </div>
+            <div class="brand-text">
+                <h1>PARFUM</h1>
+                <p>Royale</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">BESTSELLER</a></li>
+                <li><a href="#koleksi">KOLEKSI</a></li>
+                <li><a href="#profil">PROFIL</a></li>
+                <li><a href="#keranjang" class="cart-nav"><i class="fa-solid fa-shopping-cart"></i> KERANJANG</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <p class="welcome-text">Selamat Datang di Parfum Royale</p>
+            <h1 class="main-title">PARFUM</h1>
+            <h2 class="sub-title">Royale</h2>
+            <p class="quote">" Seni Dalam Setiap Tetes, Keanggunan Dalam Setiap Momen "</p>
+            <a href="#koleksi" class="btn-gold-large">Jelajahi Koleksi</a>
+        </div>
+        
+        <div class="contact-footer">
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i> <span>0856 - 6574 - 8876</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-instagram"></i> <span>0877- 8643- 6687</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-tiktok"></i> <span>0879 - 6754 - 7564</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-divider">— BESTSELLER</h2>
+        
+        <div class="bestseller-card">
+            <div class="bs-image-side">
+                <img src="images/ar blue.jpeg" alt="AR Blue Royal">
+                <button class="btn-add-cart" onclick="pilihProduk('AR Blue Royal', 950000)">TAMBAH KE KERANJANG</button>
+            </div>
+            <div class="bs-info-side">
+                <h3 class="product-title-serif">AR Blue Royal</h3>
+                <h4 class="product-subtitle-serif">Edisi Terbatas</h4>
+                <p class="product-desc">Terinspirasi dari biru lautan yang segar dan coll, AR Blue Royale menangkap esensi elite, mewah, dan berharga.</p>
+                <div class="price-box">
+                    <span class="size-label">100 ML — AR Blue Royal</span>
+                    <span class="price-text">Rp 950.000</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bestseller-card">
+            <div class="bs-image-side">
+                <img src="images/ar golden.jpeg" alt="AR Golden">
+                <button class="btn-add-cart" onclick="pilihProduk('AR Golden', 500000)">TAMBAH KE KERANJANG</button>
+            </div>
+            <div class="bs-info-side">
+                <h3 class="product-title-serif">AR Golden</h3>
+                <h4 class="product-subtitle-serif">Terlaris</h4>
+                <p class="product-desc">Terinspirasi dari emas yang sangat berharga, AR Golden menangkap esensi Pria sejati dan Berkelas.</p>
+                <div class="price-box">
+                    <span class="size-label">50 ML — AR Golden</span>
+                    <span class="price-text">Rp 500.000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="koleksi" class="section-container">
+        <h2 class="section-divider">— KOLEKSI</h2>
+        
+        <div class="grid-koleksi">
+            <div class="koleksi-card">
+                <img src="images/noir.jpeg" alt="Noir Elite">
+                <h3>Noir Elite</h3>
+                <p class="italic-desc">Keberanian dalam setiap kesemprotan</p>
+                <div class="koleksi-action">
+                    <span class="price-sm">Rp 750.000 <small>/50ML</small></span>
+                    <button class="btn-sm-gold" onclick="pilihProduk('Noir Elite', 750000)">Keranjang</button>
+                </div>
+            </div>
+            <div class="koleksi-card">
+                <img src="images/imperial.jpeg" alt="Rose Imperiale">
+                <h3>Rose Imperiale</h3>
+                <p class="italic-desc">Berpadu dengan wujud yang indah</p>
+                <div class="koleksi-action">
+                    <span class="price-sm">Rp 700.000 <small>/50ML</small></span>
+                    <button class="btn-sm-gold" onclick="pilihProduk('Rose Imperiale', 700000)">Keranjang</button>
+                </div>
+            </div>
+            <div class="koleksi-card">
+                <img src="images/aqua.jpeg" alt="Aqua">
+                <h3>Aqua</h3>
+                <p class="italic-desc">Samudra dalam sebuah botol</p>
+                <div class="koleksi-action">
+                    <span class="price-sm">Rp 500.000 <small>/50ML</small></span>
+                    <button class="btn-sm-gold" onclick="pilihProduk('Aqua', 500000)">Keranjang</button>
+                </div>
+            </div>
+            <div class="koleksi-card">
+                <img src="images/velvet.jpeg" alt="Velvet Noir">
+                <h3>Velvet Noir</h3>
+                <p class="italic-desc">Percaya diri dan misterius</p>
+                <div class="koleksi-action">
+                    <span class="price-sm">Rp 999.999 <small>/50ML</small></span>
+                    <button class="btn-sm-gold" onclick="pilihProduk('Velvet Noir', 999999)">Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="section-container profile-bg">
+        <h2 class="section-divider">— PROFIL</h2>
+        
+        <div class="team-container">
+            <div class="member-card side-member">
+                <div class="avatar-circle">
+                    <img src="images/WhatsApp Image 2026-06-20 at 02.06.10.jpeg" alt="Manajer">
+                </div>
+                <h3>Manajer</h3>
+                <h4>Parfum Royale</h4>
+                <p>Polan</p>
+            </div>
+
+            <div class="member-card center-member">
+                <div class="avatar-circle large">
+                    <img src="images/ceo.jpeg" alt="CEO">
+                </div>
+                <h3>CEO</h3>
+                <h4>Parfum Royale</h4>
+                <p>Ahmad Rasyid</p>
+            </div>
+
+            <div class="member-card side-member">
+                <div class="avatar-circle">
+                    <img src="images/WhatsApp Image 2026-06-20 at 02.07.10.jpeg" alt="Direktur">
+                </div>
+                <h3>Direktur</h3>
+                <h4>Parfum Royale</h4>
+                <p>Polin</p>
+            </div>
+        </div>
+
+        <div class="profile-about">
+            <h2>PARFUM ROYALE</h2>
+            <p>Parfum Royale merupakan wangi eksklusif yang dirancang khusus untuk menonjolkan keanggunan dan karakter kuat setiap setiap penggunanya. Dengan perpaduan harmonis antara aroma bunga yang lembut, rempah yang hangat, dan nada dasar kayu yang mendalam, parfum ini menciptakan kesan yang mewah yang tahan lama dan memikat hati.</p>
+            <p>Setiap tetesnya menyajikan pengalaman wangi yang istimewa, cocok digunakan dalam momen formal maupun santai, serta menjadi symbol kemewahan yang tak lekang oleh waktu, yang menjadikan Royale pilihan sempurna bagi anda yang mengutamakan kualitas dan gaya hidup berkelas.</p>
+        </div>
+    </section>
+
+    <section id="keranjang" class="section-container">
+        <h2 class="section-divider">— Keranjang</h2>
+        
+        <div class="checkout-box">
+            <div class="checkout-top">
+                <div class="item-selected-details">
+                    <img id="cart-img" src="images/ar blue.jpeg" alt="Selected Parfum">
+                    <div class="item-title-qty">
+                        <h3 id="cart-item-name">AR Golden</h3>
+                        <p id="cart-item-price">Rp 500.000</p>
+                        <div class="qty-control">
+                            <button onclick="ubahJumlah(-1)">—</button>
+                            <span id="cart-qty">1</span>
+                            <button onclick="ubahJumlah(1)">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="billing-table">
+                    <div class="bill-row">
+                        <span>Subtotal</span>
+                        <span id="bill-subtotal">Rp 500.000</span>
+                    </div>
+                    <div class="bill-row">
+                        <span>Ongkir</span>
+                        <span id="bill-shipping">Rp 50.000</span>
+                    </div>
+                    <div class="bill-row total-row">
+                        <span>Total</span>
+                        <span id="bill-total">Rp 550.000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-delivery">
+                <h3>Data Pengirim</h3>
+                
+                <form id="orderForm" onsubmit="prosesCheckout(event)">
+                    <div class="form-group">
+                        <label>Nama Lengkap *</label>
+                        <input type="text" value="Ahmad Rasyid" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" value="ahmad@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nomor Telepon *</label>
+                        <input type="text" value="0821 6142 0926" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Alamat Lengkap *</label>
+                        <textarea rows="2" required>Kabupaten Gayo Lues, Kutelintang, Jalan Badak No 207</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Metode Pembayaran *</label>
+                        <select required>
+                            <option value="BSI">BSI</option>
+                            <option value="Mandiri">Mandiri</option>
+                            <option value="BNI">BNI</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit-checkout">Konfirmasi Pembayaran</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
